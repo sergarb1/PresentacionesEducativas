@@ -1,0 +1,43 @@
+﻿# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-standalone/
+
+# Entregas a compis/carpetas de transferencia (el PDF ya vive en output/)
+/entregas/
+
+# Export output (PDFs sí se versionan dentro de output/)
+*.pdf
+!output/*.pdf
+
+# Root entry files (except AGENTS.md and README.md)
+/*.md
+!AGENTS.md
+!README.md
+!ud07-psp-http-apis-rest-bloc-02.md
+!ud08-psp-apis-comerciales.md
+
+# Presentation sources and generated exports (both versioned now)
+output/*.png
+output/*.pptx
+
+# Legacy HTML source material
+slides/*
+!slides/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Internal
+.serena/
+.opencode/
+
+# Scratch de trabajo local (pruebas de conversion, borradores)
+.tmp-*/

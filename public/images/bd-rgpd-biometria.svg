@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420">
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <!-- escudo -->
+    <path d="M230 30l120 40v120c0 84-52 134-120 160-68-26-120-76-120-160V70z" fill="#EFF6FF" stroke="#2563EB" stroke-width="4"/>
+    <!-- huella esquemática -->
+    <g stroke="#2563EB" stroke-width="7" fill="none" stroke-linecap="round">
+      <path d="M230 150c-30 0-42 24-42 46 0 22 6 40 14 56"/>
+      <path d="M230 150c30 0 42 24 42 46 0 22-6 40-14 56"/>
+      <path d="M230 176c-18 0-24 14-24 28 0 16 4 30 10 44"/>
+      <path d="M230 176c18 0 24 14 24 28 0 16-4 30-10 44"/>
+      <path d="M230 202v30"/>
+    </g>
+    <text x="230" y="378" text-anchor="middle" font-size="17" font-weight="800" fill="#1E3A8A">Dato biométrico</text>
+    <text x="230" y="402" text-anchor="middle" font-size="14" fill="#1E40AF">categoría especial · art. 9 RGPD</text>
+
+    <!-- requisitos -->
+    <g>
+      <rect x="410" y="30" width="560" height="72" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+      <circle cx="450" cy="66" r="15" fill="#22C55E"/>
+      <path d="M443 66l5 6 9-12" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <text x="480" y="62" font-size="16" font-weight="700" fill="#1A1A2E">Consentimiento explícito</text>
+      <text x="480" y="84" font-size="14" fill="#475569">Sí o sí, y con su fecha guardada en la base de datos.</text>
+
+      <rect x="410" y="114" width="560" height="72" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+      <circle cx="450" cy="150" r="15" fill="#22C55E"/>
+      <path d="M443 150l5 6 9-12" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <text x="480" y="146" font-size="16" font-weight="700" fill="#1A1A2E">Alternativa real</text>
+      <text x="480" y="168" font-size="14" fill="#475569">Quien no quiera dar la huella entra con tarjeta o código.</text>
+
+      <rect x="410" y="198" width="560" height="72" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+      <circle cx="450" cy="234" r="15" fill="#22C55E"/>
+      <path d="M443 234l5 6 9-12" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <text x="480" y="230" font-size="16" font-weight="700" fill="#1A1A2E">Minimización</text>
+      <text x="480" y="252" font-size="14" fill="#475569">Se guarda la plantilla cifrada, nunca la imagen de la huella.</text>
+
+      <rect x="410" y="282" width="560" height="72" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+      <circle cx="450" cy="318" r="15" fill="#22C55E"/>
+      <path d="M443 318l5 6 9-12" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <text x="480" y="314" font-size="16" font-weight="700" fill="#1A1A2E">Borrado al darse de baja</text>
+      <text x="480" y="336" font-size="14" fill="#475569">No se deja “por si vuelve”: se borra la huella y sus accesos.</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,986 @@
+/* ========================================
+   Presentaciones Educativas — Slidev
+   Estilo: Flat Design / Swiss Modernism, Light Mode
+   Base: Inter + JetBrains Mono
+   ======================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+:root {
+  --slidev-theme-primary: #2563EB;
+  --color-primary: #2563EB;
+  --color-heading: #1A1A2E;
+  --color-text: #333333;
+  font-size: 18px;
+}
+
+/* ══════════════════════════════════════════
+   BASE & TYPOGRAPHY
+   ══════════════════════════════════════════ */
+
+.slidev-layout {
+  font-family: 'Inter', sans-serif;
+  color: #333333;
+  background-color: #FFFFFF;
+  padding: 2.4rem 3.4rem;
+  box-sizing: border-box;
+}
+
+.slidev-layout h1 {
+  font-size: 2.7rem;
+  font-weight: 800;
+  color: #1A1A2E;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.5px;
+}
+
+.slidev-layout h2 {
+  font-size: 2.15rem;
+  font-weight: 700;
+  color: #1A1A2E;
+  line-height: 1.25;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.04em;
+}
+
+.slidev-layout h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #2563EB;
+  margin-top: 0;
+  margin-bottom: 0.8rem;
+}
+
+.slidev-layout p {
+  margin-top: 0.4rem;
+  margin-bottom: 0.4rem;
+  line-height: 1.48;
+}
+
+.slidev-layout:not(.cover):not(.closing) h2::before {
+  content: '';
+  display: inline-block;
+  width: 0.3rem;
+  height: 1.5em;
+  margin-right: 0.55rem;
+  vertical-align: -0.27em;
+  border-radius: 99px;
+  background: #2563EB;
+}
+
+.slidev-layout strong {
+  color: #1A1A2E;
+  font-weight: 700;
+}
+
+/* ══════════════════════════════════════════
+   TAULES
+   ══════════════════════════════════════════ */
+
+.slidev-layout table {
+  font-size: 0.9rem;
+  margin: 0.8rem auto;
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #E5E7EB;
+}
+
+.slidev-layout table th {
+  background: #2563EB;
+  color: #FFFFFF;
+  padding: 8px 16px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.slidev-layout table td {
+  padding: 7px 16px;
+  border-bottom: 1px solid #E5E7EB;
+  text-align: left;
+}
+
+.slidev-layout table tr:last-child td {
+  border-bottom: none;
+}
+
+.slidev-layout table tr:nth-child(even) td {
+  background: #F8F9FA;
+}
+
+/* ══════════════════════════════════════════
+   BLOCKQUOTES
+   ══════════════════════════════════════════ */
+
+.slidev-layout blockquote {
+  border-left: 5px solid #2563EB;
+  padding: 10px 18px;
+  background: #EFF6FF;
+  font-style: italic;
+  margin: 0.8rem 0;
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 8px;
+  color: #1E3A8A;
+}
+
+/* ══════════════════════════════════════════
+   CODE & PRE
+   ══════════════════════════════════════════ */
+
+.slidev-layout code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85em;
+}
+
+.slidev-layout :not(pre) > code {
+  background: #F1F5F9;
+  color: #0F172A;
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+  border: 1px solid #E2E8F0;
+}
+
+.slidev-layout pre {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  margin: 0.6rem 0;
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08);
+}
+
+.slidev-layout pre code {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+/* ══════════════════════════════════════════
+   CODE-CARD DARK THEME
+   Forces readable light colors on dark #1E293B background
+   ══════════════════════════════════════════ */
+
+/* Base: all text inside .code-card pre is light by default */
+.code-card pre,
+.code-card pre code,
+.code-card pre code * {
+  color: #E2E8F0 !important;
+}
+
+.code-card pre {
+  background: #1E293B !important;
+  color: #E2E8F0 !important;
+  padding: 12px 16px !important;
+}
+
+.code-card pre code {
+  background: transparent !important;
+}
+
+/* All direct children and spans inherit light color unless overridden below */
+.code-card pre *,
+.code-card pre code * {
+  color: inherit;
+}
+
+/* Token overrides — bright, readable colors on dark bg */
+.code-card .keyword,
+.code-card .type,
+.code-card .class-name,
+.code-card .tag {
+  color: #C084FC !important;
+}
+
+.code-card .string,
+.code-card .char {
+  color: #86EFAC !important;
+}
+
+.code-card .comment,
+.code-card .block-comment {
+  color: #CBD5E1 !important;
+  font-style: italic;
+}
+
+.code-card .function,
+.code-card .method {
+  color: #60A5FA !important;
+}
+
+.code-card .number {
+  color: #FCA5A5 !important;
+}
+
+.code-card .variable,
+.code-card .property {
+  color: #F0ABFC !important;
+}
+
+.code-card .operator,
+.code-card .punctuation {
+  color: #FDE68A !important;
+}
+
+.code-card .decorator {
+  color: #FDE68A !important;
+}
+
+.code-card .builtin {
+  color: #38BDF8 !important;
+}
+
+/* Marcatge d'errors dins d'una diapositiva (fons clar) */
+.slidev-layout .error-inline {
+  color: #B91C1C;
+  font-weight: 700;
+  text-decoration: underline wavy;
+}
+
+/* Marcatge d'errors dins d'una code-card (fons fosc #1E293B) */
+.code-card .error-inline,
+.code-card pre code .error-inline {
+  color: #FCA5A5 !important;
+  font-weight: 700;
+  text-decoration: underline wavy;
+}
+
+/* ══════════════════════════════════════════
+   SHIKI DARK THEME (fallback for non-.code-card blocks)
+   ══════════════════════════════════════════ */
+
+.slidev-layout pre.shiki,
+.slidev-layout pre[data-theme="dark"] {
+  background: #1E293B !important;
+  color: #E2E8F0 !important;
+}
+
+/* Bloques markdown con Shiki dual-theme (vitesse-dark/light):
+   usar SIEMPRE la paleta dark (tokens claros) sobre el fondo oscuro forzado.
+   Sin esto, en light mode los spans usan --shiki-light (texto oscuro) y son ilegibles. */
+.slidev-layout pre.shiki span {
+  color: var(--shiki-dark, #E2E8F0) !important;
+}
+
+/* Tonos de vitesse-dark con contraste insuficiente sobre #1E293B → equivalentes AA (>=4.5:1) */
+.slidev-layout pre.shiki span[style*="--shiki-dark: #666666"] { color: #B8C4D4 !important; }
+.slidev-layout pre.shiki span[style*="--shiki-dark: #758575"] { color: #A9B7C6 !important; }
+.slidev-layout pre.shiki span[style*="--shiki-dark: #4C9A91"] { color: #63C0B2 !important; }
+.slidev-layout pre.shiki span[style*="--shiki-dark: #CB7676"] { color: #E39A9A !important; }
+.slidev-layout pre.shiki span[style*="--shiki-dark: #4D9375"] { color: #6FC49A !important; }
+.slidev-layout pre.shiki span[style*="--shiki-dark: #C98A7D"] { color: #E0A99C !important; }
+
+.slidev-layout pre.shiki span,
+.slidev-layout pre[data-theme="dark"] span {
+  color: inherit;
+}
+
+.slidev-layout pre.shiki .keyword,
+.slidev-layout pre[data-theme="dark"] .keyword {
+  color: #C084FC !important;
+}
+
+.slidev-layout pre.shiki .string,
+.slidev-layout pre[data-theme="dark"] .string {
+  color: #86EFAC !important;
+}
+
+.slidev-layout pre.shiki .comment,
+.slidev-layout pre[data-theme="dark"] .comment {
+  color: #CBD5E1 !important;
+  font-style: italic;
+}
+
+.slidev-layout pre.shiki .function,
+.slidev-layout pre[data-theme="dark"] .function {
+  color: #60A5FA !important;
+}
+
+.slidev-layout pre.shiki .number,
+.slidev-layout pre[data-theme="dark"] .number {
+  color: #FCA5A5 !important;
+}
+
+.slidev-layout pre.shiki .type,
+.slidev-layout pre[data-theme="dark"] .type {
+  color: #38BDF8 !important;
+}
+
+.slidev-layout pre.shiki .variable,
+.slidev-layout pre[data-theme="dark"] .variable {
+  color: #F0ABFC !important;
+}
+
+.slidev-layout pre.shiki .operator,
+.slidev-layout pre[data-theme="dark"] .operator {
+  color: #FDE68A !important;
+}
+
+.slidev-layout pre.shiki .punctuation,
+.slidev-layout pre[data-theme="dark"] .punctuation {
+  color: #CBD5E1 !important;
+}
+
+.slidev-layout pre.shiki .class-name,
+.slidev-layout pre[data-theme="dark"] .class-name {
+  color: #38BDF8 !important;
+}
+
+.slidev-layout pre.shiki .decorator,
+.slidev-layout pre[data-theme="dark"] .decorator {
+  color: #FDE68A !important;
+}
+
+/* ══════════════════════════════════════════
+   LLISTES
+   ══════════════════════════════════════════ */
+
+.slidev-layout ul, .slidev-layout ol {
+  text-align: left;
+  margin-left: 1.2rem;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.slidev-layout li {
+  margin-bottom: 0.25rem;
+}
+
+/* ══════════════════════════════════════════
+   COMPONENTS
+   ══════════════════════════════════════════ */
+
+/* --- Avisos --- */
+.warning {
+  background: #FFFBEB;
+  border: 1px solid #FDE68A;
+  border-left: 4px solid #F59E0B;
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  color: #1A1A2E;
+  font-weight: 500;
+  font-size: 0.98rem;
+  box-sizing: border-box;
+  margin: 0.5rem 0;
+}
+
+.warning::before {
+  content: "⚠️";
+  margin-right: 0.5rem;
+  font-size: 1.05em;
+}
+
+.info {
+  background: #EFF6FF;
+  border: 1px solid #BFDBFE;
+  border-left: 4px solid #2563EB;
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  color: #1A1A2E;
+  font-weight: 500;
+  font-size: 0.98rem;
+  box-sizing: border-box;
+  margin: 0.5rem 0;
+}
+
+.info::before {
+  content: "ℹ️";
+  margin-right: 0.5rem;
+  font-size: 1.05em;
+}
+
+.success {
+  background: #F0FDF4;
+  border: 1px solid #BBF7D0;
+  border-left: 4px solid #22C55E;
+  border-radius: 12px;
+  padding: 0.8rem 1rem;
+  color: #1A1A2E;
+  font-weight: 500;
+  font-size: 0.98rem;
+  box-sizing: border-box;
+  margin: 0.5rem 0;
+}
+
+.success::before {
+  content: "✅";
+  margin-right: 0.5rem;
+  font-size: 1.05em;
+}
+
+/* --- Frase destacada ("La idea en una frase") --- */
+.key-idea {
+  position: relative;
+  max-width: 56rem;
+  margin: 1.8rem auto 0;
+  padding: 1.5rem 2rem 1.5rem 3.9rem;
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-left: 6px solid #2563EB;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(26, 26, 46, 0.07);
+  box-sizing: border-box;
+}
+
+.key-idea::before {
+  content: '\201C';
+  position: absolute;
+  left: 1.05rem;
+  top: 0.5rem;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 3.4rem;
+  line-height: 1;
+  color: #2563EB;
+  opacity: 0.5;
+}
+
+.key-idea .key-idea-text {
+  font-size: 1.42rem;
+  line-height: 1.55;
+  color: #1A1A2E;
+  font-weight: 500;
+}
+
+.key-idea .key-idea-text strong {
+  color: #2563EB;
+}
+
+.key-idea .key-idea-text code {
+  font-size: 0.92em;
+}
+
+/* --- Pasos / Processos --- */
+.step {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  margin-bottom: 0.6rem;
+}
+
+.step-number {
+  flex-shrink: 0;
+  width: 1.8rem;
+  height: 1.8rem;
+  background: #2563EB;
+  color: white;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 0.85rem;
+}
+
+.step-content {
+  flex: 1;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+/* --- Graella de característiques --- */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+  max-width: 100%;
+}
+
+.feature-item {
+  text-align: center;
+  padding: 1rem;
+  background: #FFFFFF;
+  border-radius: 14px;
+  border: 1px solid #E5E7EB;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.feature-icon {
+  font-size: 2rem;
+  margin-bottom: 0.4rem;
+  display: block;
+}
+
+/* --- Comparació --- */
+.comparison-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2rem;
+  max-width: 100%;
+}
+
+.comparison-item {
+  background: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 14px;
+  padding: 1.2rem;
+  font-size: 0.96rem;
+}
+
+.comparison-item.good {
+  border-color: #86EFAC;
+}
+
+.comparison-item.bad {
+  border-color: #FCA5A5;
+}
+
+/* --- Code Card --- */
+.code-card {
+  background: #1E293B;
+  border-radius: 12px;
+  overflow: hidden;
+  max-width: 100%;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  margin: 0.5rem 0;
+}
+
+.code-card-header {
+  background: #0F172A;
+  padding: 6px 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid #334155;
+}
+
+.code-card-dots {
+  display: flex;
+  gap: 5px;
+}
+
+.code-card-dots span {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.code-card-dots span:nth-child(1) { background: #EF4444; }
+.code-card-dots span:nth-child(2) { background: #F59E0B; }
+.code-card-dots span:nth-child(3) { background: #22C55E; }
+
+.code-card-title {
+  color: #CBD5E1;
+  font-size: 0.72rem;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.code-card-badge {
+  background: #2563EB;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.62rem;
+  font-weight: 600;
+  margin-left: auto;
+}
+
+.code-card pre {
+  margin: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: #1E293B !important;
+  padding: 12px 16px !important;
+}
+
+/* --- Terminal --- */
+.terminal {
+  background: #0F172A;
+  border-radius: 12px;
+  padding: 1.2rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.84rem;
+  line-height: 1.6;
+  color: #E2E8F0;
+  white-space: pre-wrap;
+  overflow-x: auto;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  box-sizing: border-box;
+}
+
+.terminal .prompt {
+  color: #34D399;
+  user-select: none;
+}
+
+.terminal .output {
+  color: #CBD5E1;
+}
+
+.terminal .highlight {
+  color: #38BDF8;
+}
+
+.terminal .error {
+  color: #F87171;
+}
+
+/* --- Pregunta / Resposta --- */
+.question-card {
+  background: #F5F3FF;
+  border: 1px solid #DDD6FE;
+  border-left: 4px solid #8B5CF6;
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  font-size: 1rem;
+  box-sizing: border-box;
+  margin: 0.5rem 0;
+}
+
+.question-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.8rem;
+  height: 1.8rem;
+  background: #8B5CF6;
+  color: white;
+  border-radius: 50%;
+  font-weight: 800;
+  font-size: 0.9rem;
+  margin-right: 0.5rem;
+  vertical-align: middle;
+}
+
+.answer-card {
+  background: #F0FDF4;
+  border: 1px solid #BBF7D0;
+  border-left: 4px solid #22C55E;
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  font-size: 1rem;
+  margin-top: 0.8rem;
+  box-sizing: border-box;
+}
+
+/* --- Badges --- */
+.badge {
+  display: inline-block;
+  padding: 0.2em 0.7em;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.badge-blue { background: #EFF6FF; color: #2563EB; }
+.badge-purple { background: #F5F3FF; color: #7C3AED; }
+.badge-teal { background: #F0FDFA; color: #0D9488; }
+.badge-orange { background: #FFF7ED; color: #EA580C; }
+.badge-pink { background: #FDF2F8; color: #DB2777; }
+.badge-green { background: #F0FDF4; color: #16A34A; }
+
+/* --- Layout utils --- */
+/* Diapositivas con poco contenido: centrar verticalmente y agrandar la letra.
+   Activación: class: sparse-slide en el frontmatter de la diapositiva. */
+/* Diapositivas densas: compactación puntual (solo donde haga falta, nunca global).
+   Activación: class: compact-slide en el frontmatter de la diapositiva. */
+.slidev-layout.compact-slide {
+  padding-top: 1.2rem;
+  padding-bottom: 1.2rem;
+}
+
+.slidev-layout.compact-slide h2 {
+  font-size: 1.85rem;
+  margin-bottom: 0.35rem;
+}
+
+.slidev-layout.compact-slide h3 {
+  font-size: 1.12rem;
+  margin-bottom: 0.4rem;
+}
+
+.slidev-layout.compact-slide p {
+  font-size: 0.92rem;
+  margin-top: 0.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.slidev-layout.compact-slide table {
+  font-size: 0.8rem;
+  margin: 0.45rem auto;
+}
+
+.slidev-layout.compact-slide table td,
+.slidev-layout.compact-slide table th {
+  padding: 4px 12px;
+}
+
+.slidev-layout.compact-slide pre {
+  margin: 0.4rem 0;
+}
+
+.slidev-layout.compact-slide .info,
+.slidev-layout.compact-slide .warning,
+.slidev-layout.compact-slide .success {
+  font-size: 0.88rem;
+  padding: 0.5rem 0.85rem;
+  margin: 0.35rem 0;
+}
+
+.slidev-layout.compact-slide .two-cols {
+  align-items: start;
+}
+
+/* Fichas de ejemplo compactas (HU completas): listas y citas más ajustadas */
+.slidev-layout.compact-slide ul {
+  font-size: 0.9rem;
+  line-height: 1.42;
+}
+
+.slidev-layout.compact-slide li {
+  margin-bottom: 0.15rem;
+}
+
+.slidev-layout.compact-slide blockquote {
+  margin: 0.4rem 0;
+  padding: 7px 14px;
+  font-size: 0.95rem;
+}
+.slidev-layout.sparse-slide {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 1.8rem;
+  padding-bottom: 1.8rem;
+}
+
+.slidev-layout.sparse-slide h2 {
+  font-size: 2.35rem;
+}
+
+.slidev-layout.sparse-slide h3 {
+  font-size: 1.35rem;
+}
+
+.slidev-layout.sparse-slide p {
+  font-size: 1.22rem;
+  line-height: 1.55;
+}
+
+.slidev-layout.sparse-slide ul {
+  font-size: 1.15rem;
+}
+
+.slidev-layout.sparse-slide .info,
+.slidev-layout.sparse-slide .warning,
+.slidev-layout.sparse-slide .success {
+  font-size: 1.08rem;
+}
+
+.two-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  /* Columnas alineadas por arriba: con `center` las columnas de distinto alto
+     arrancaban a alturas distintas y la diapositiva se veía descuadrada. */
+  align-items: start;
+}
+
+/* .left/.right son columnas de .two-cols: el contenido (steps, info,
+   terminal) siempre alineado a la izquierda aunque la columna esté a la derecha */
+.left, .right { text-align: left; }
+
+/* ══════════════════════════════════════════
+   LAYOUTS: COVER & END
+   ══════════════════════════════════════════ */
+
+.slidev-layout.cover {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 0 !important;
+  margin: 0 !important;
+  background-image: url('/images/fondo.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: left;
+  overflow: hidden;
+}
+
+.slidev-layout.cover .cover-logo {
+  position: absolute;
+  top: 7%;
+  left: 7%;
+  z-index: 2;
+}
+
+.slidev-layout.cover .cover-logo img {
+  height: 110px;
+  width: auto;
+}
+
+.slidev-layout.cover .cover-content {
+  position: absolute;
+  top: 30%;
+  left: 7%;
+  max-width: 70%;
+  z-index: 2;
+}
+
+/* ══════════════════════════════════════════
+   DIAGRAMAS EXCALIDRAW
+   ══════════════════════════════════════════ */
+/* Marco neutro para incrustar diagramas .excalidraw (via slidev-addon-excalidraw):
+   la diapositiva solo pone <Excalidraw drawFilePath="/diagrams/x.excalidraw" />.
+   El SVG lleva atributos width/height fijos y el addon les añade width/height:auto,
+   por lo que el marco les fija max-height explícito en px: height:400px del marco
+   no sería respetado por un SVG con height:auto sin un techo relativo. */
+.diagram-frame {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 400px;
+  margin-top: 0.5rem;
+}
+
+.diagram-frame .diagram-svg {
+  max-width: 100%;
+  max-height: 100%;
+  height: 100%;
+  width: 100%;
+  min-height: 0;
+  overflow: hidden;
+  /* El SVG conserva su proporción y suele ser más estrecho que el marco:
+     sin flex quedaba pegado al borde izquierdo y el dibujo parecía
+     desplazado fuera del recuadro. */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.diagram-frame .diagram-svg svg {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+}
+
+/* Variant compacta: diapositivas que combinan el diagrama con más contenido */
+.diagram-frame.diagram-medium {
+  height: 360px;
+}
+
+/* Variant extra compacta: diagrama ancho + caja de texto debajo en la misma diapositiva */
+.diagram-frame.diagram-small {
+  height: 300px;
+  flex-shrink: 0;
+}
+
+.slidev-layout.cover .cover-content h1 {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: #000000;
+  line-height: 1.15;
+  margin-bottom: 1.5rem;
+  text-transform: none;
+  letter-spacing: -0.5px;
+}
+
+.slidev-layout.cover .cover-content h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #1A1A2E;
+  line-height: 1.35;
+  margin: 0;
+  text-transform: none;
+}
+
+.slidev-layout.cover .cover-author {
+  position: absolute;
+  bottom: 8%;
+  left: 7%;
+  z-index: 2;
+}
+
+.slidev-layout.cover .cover-author p {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #000000;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.slidev-layout.closing {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 0 !important;
+  margin: 0 !important;
+  background-image: url('/images/fondoFin.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+.slidev-layout.closing .end-logos {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5rem;
+}
+
+.slidev-layout.closing .end-logos img.logo-ceedcv {
+  height: 100px;
+  width: auto;
+}
+
+.slidev-layout.closing .end-logos img.logo-cc {
+  height: 85px;
+  width: auto;
+}
+
+/* ── SGC + KM: imágenes de fuentes, capturas de software y créditos ── */
+.media-banner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 0.25rem;
+}
+.media-banner img {
+  border-radius: 16px;
+  border: 1px solid #E2E8F0;
+  max-height: 300px;
+  max-width: 88%;
+  object-fit: cover;
+}
+.media-banner.small img {
+  max-height: 170px;
+}
+.credit {
+  font-size: 0.78rem;
+  color: #475569;
+  text-align: center;
+  margin-top: 0.3rem;
+}
+.shot-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  align-items: start;
+  margin-top: 0.25rem;
+}
+.shot-grid img {
+  display: block;
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid #E2E8F0;
+}
+.shot-grid figcaption {
+  font-size: 0.85rem;
+  color: #475569;
+  text-align: center;
+  margin-top: 0.25rem;
+}

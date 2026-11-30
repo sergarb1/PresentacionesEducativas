@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400">
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <!-- 1 · TABLA -->
+    <rect x="15" y="18" width="270" height="364" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+    <rect x="95" y="52" width="110" height="30" rx="8" fill="#2563EB"/>
+    <rect x="95" y="52" width="110" height="92" rx="8" fill="none" stroke="#2563EB" stroke-width="2"/>
+    <line x1="95" y1="112" x2="205" y2="112" stroke="#BFDBFE" stroke-width="2"/>
+    <line x1="95" y1="124" x2="205" y2="124" stroke="#BFDBFE" stroke-width="2"/>
+    <line x1="150" y1="82" x2="150" y2="144" stroke="#BFDBFE" stroke-width="2"/>
+    <text x="150" y="212" text-anchor="middle" font-size="20" font-weight="800" fill="#1A1A2E">TABLA</text>
+    <text x="150" y="242" text-anchor="middle" font-size="16" fill="#2563EB" font-weight="600">Guarda los datos</text>
+    <text x="150" y="272" text-anchor="middle" font-size="15" fill="#475569">Filas y columnas</text>
+    <text x="150" y="300" text-anchor="middle" font-size="15" fill="#475569">Clientes, productos</text>
+    <text x="150" y="328" text-anchor="middle" font-size="15" fill="#475569">ventas…</text>
+
+    <!-- 2 · CONSULTA -->
+    <rect x="315" y="18" width="270" height="364" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+    <rect x="385" y="52" width="110" height="94" rx="10" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="2"/>
+    <line x1="400" y1="78" x2="480" y2="78" stroke="#93C5FD" stroke-width="5" stroke-linecap="round"/>
+    <line x1="400" y1="98" x2="465" y2="98" stroke="#93C5FD" stroke-width="5" stroke-linecap="round"/>
+    <line x1="400" y1="118" x2="475" y2="118" stroke="#93C5FD" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="480" cy="122" r="26" fill="#FFFFFF" stroke="#2563EB" stroke-width="7"/>
+    <line x1="499" y1="141" x2="520" y2="162" stroke="#2563EB" stroke-width="8" stroke-linecap="round"/>
+    <text x="450" y="212" text-anchor="middle" font-size="20" font-weight="800" fill="#1A1A2E">CONSULTA</text>
+    <text x="450" y="242" text-anchor="middle" font-size="16" fill="#2563EB" font-weight="600">Pregunta a los datos</text>
+    <text x="450" y="272" text-anchor="middle" font-size="15" fill="#475569">“Ventas de este mes”</text>
+    <text x="450" y="300" text-anchor="middle" font-size="15" fill="#475569">“Clientes de Valencia”</text>
+    <text x="450" y="328" text-anchor="middle" font-size="15" fill="#475569">No modifica nada</text>
+
+    <!-- 3 · FORMULARIO -->
+    <rect x="615" y="18" width="270" height="364" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+    <rect x="680" y="52" width="140" height="96" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+    <rect x="694" y="66" width="112" height="12" rx="6" fill="#EFF6FF"/>
+    <rect x="694" y="88" width="90" height="12" rx="6" fill="#EFF6FF"/>
+    <rect x="694" y="110" width="104" height="12" rx="6" fill="#EFF6FF"/>
+    <rect x="694" y="130" width="58" height="14" rx="7" fill="#2563EB"/>
+    <text x="750" y="212" text-anchor="middle" font-size="20" font-weight="800" fill="#1A1A2E">FORMULARIO</text>
+    <text x="750" y="242" text-anchor="middle" font-size="16" fill="#2563EB" font-weight="600">Introduce datos</text>
+    <text x="750" y="272" text-anchor="middle" font-size="15" fill="#475569">Una ficha por registro</text>
+    <text x="750" y="300" text-anchor="middle" font-size="15" fill="#475569">Alta de un cliente</text>
+    <text x="750" y="328" text-anchor="middle" font-size="15" fill="#475569">Menos errores</text>
+
+    <!-- 4 · INFORME -->
+    <rect x="915" y="18" width="270" height="364" rx="18" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+    <rect x="980" y="46" width="94" height="108" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <rect x="994" y="62" width="66" height="7" rx="3" fill="#CBD5E1"/>
+    <rect x="994" y="77" width="50" height="7" rx="3" fill="#E2E8F0"/>
+    <rect x="994" y="92" width="58" height="7" rx="3" fill="#E2E8F0"/>
+    <rect x="994" y="118" width="12" height="22" rx="3" fill="#2563EB"/>
+    <rect x="1012" y="110" width="12" height="30" rx="3" fill="#2563EB"/>
+    <rect x="1030" y="100" width="12" height="40" rx="3" fill="#60A5FA"/>
+    <text x="1050" y="212" text-anchor="middle" font-size="20" font-weight="800" fill="#1A1A2E">INFORME</text>
+    <text x="1050" y="242" text-anchor="middle" font-size="16" fill="#2563EB" font-weight="600">Presenta los datos</text>
+    <text x="1050" y="272" text-anchor="middle" font-size="15" fill="#475569">Ordenado, con totales</text>
+    <text x="1050" y="300" text-anchor="middle" font-size="15" fill="#475569">Para leer o imprimir</text>
+    <text x="1050" y="328" text-anchor="middle" font-size="15" fill="#475569">Listado de ventas</text>
+  </g>
+</svg>

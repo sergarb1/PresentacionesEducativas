@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 430">
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <!-- llaves superiores -->
+    <line x1="150" y1="62" x2="830" y2="62" stroke="#94A3B8" stroke-width="2"/>
+    <line x1="150" y1="62" x2="150" y2="74" stroke="#94A3B8" stroke-width="2"/>
+    <line x1="830" y1="62" x2="830" y2="74" stroke="#94A3B8" stroke-width="2"/>
+    <text x="490" y="48" text-anchor="middle" font-size="17" font-weight="700" fill="#1A1A2E">CAMPO = cada columna</text>
+    <text x="490" y="48" dx="0" dy="0" font-size="17" fill="#475569"></text>
+
+    <!-- cabecera -->
+    <rect x="150" y="80" width="140" height="56" fill="#1D4ED8"/>
+    <rect x="290" y="80" width="260" height="56" fill="#2563EB"/>
+    <rect x="550" y="80" width="140" height="56" fill="#2563EB"/>
+    <rect x="690" y="80" width="140" height="56" fill="#2563EB"/>
+    <g fill="#FFFFFF" font-size="17" font-weight="700" text-anchor="middle">
+      <text x="220" y="115">ID</text>
+      <text x="420" y="115">Nombre</text>
+      <text x="620" y="115">Precio</text>
+      <text x="760" y="115">Stock</text>
+    </g>
+
+    <!-- columna clave -->
+    <rect x="150" y="136" width="140" height="168" fill="#EFF6FF"/>
+
+    <!-- filas -->
+    <g font-size="17" fill="#1A1A2E" text-anchor="middle">
+      <text x="220" y="170">1</text><text x="420" y="170">Camiseta azul</text><text x="620" y="170">12,00 €</text><text x="760" y="170">24</text>
+      <text x="220" y="226">2</text><text x="420" y="226">Camiseta roja</text><text x="620" y="226">12,00 €</text><text x="760" y="226">8</text>
+      <text x="220" y="282">3</text><text x="420" y="282">Gorra negra</text><text x="620" y="282">9,00 €</text><text x="760" y="282">15</text>
+    </g>
+    <g stroke="#E5E7EB" stroke-width="2">
+      <line x1="150" y1="136" x2="830" y2="136"/>
+      <line x1="150" y1="192" x2="830" y2="192"/>
+      <line x1="150" y1="248" x2="830" y2="248"/>
+      <line x1="150" y1="304" x2="830" y2="304"/>
+      <line x1="290" y1="80" x2="290" y2="304"/>
+      <line x1="550" y1="80" x2="550" y2="304"/>
+      <line x1="690" y1="80" x2="690" y2="304"/>
+      <line x1="830" y1="80" x2="830" y2="304"/>
+      <rect x="150" y="80" width="680" height="224" fill="none"/>
+    </g>
+
+    <!-- fila destacada: registro -->
+    <rect x="150" y="192" width="680" height="56" fill="none" stroke="#F59E0B" stroke-width="4"/>
+
+    <!-- llave inferior -->
+    <line x1="150" y1="330" x2="830" y2="330" stroke="#94A3B8" stroke-width="2"/>
+    <line x1="150" y1="330" x2="150" y2="318" stroke="#94A3B8" stroke-width="2"/>
+    <line x1="830" y1="330" x2="830" y2="318" stroke="#94A3B8" stroke-width="2"/>
+    <text x="490" y="358" text-anchor="middle" font-size="17" font-weight="700" fill="#1A1A2E">REGISTRO = cada fila (la camiseta roja entera)</text>
+
+    <!-- aviso clave principal -->
+    <rect x="855" y="80" width="168" height="224" rx="14" fill="#FFFBEB" stroke="#FDE68A" stroke-width="2"/>
+    <text x="939" y="130" text-anchor="middle" font-size="30">🔑</text>
+    <text x="939" y="172" text-anchor="middle" font-size="15" font-weight="800" fill="#92400E">CLAVE</text>
+    <text x="939" y="194" text-anchor="middle" font-size="15" font-weight="800" fill="#92400E">PRINCIPAL</text>
+    <text x="939" y="226" text-anchor="middle" font-size="14" fill="#78350F">El ID no se</text>
+    <text x="939" y="246" text-anchor="middle" font-size="14" fill="#78350F">repite nunca</text>
+    <text x="939" y="272" text-anchor="middle" font-size="14" fill="#78350F">El nombre, sí</text>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440">
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <!-- Ventas -->
+    <rect x="20" y="40" width="300" height="240" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <path d="M20 54a14 14 0 0 1 14-14h272a14 14 0 0 1 14 14v30H20z" fill="#2563EB"/>
+    <text x="170" y="78" text-anchor="middle" font-size="17" font-weight="800" fill="#FFFFFF">Ventas</text>
+    <text x="40" y="118" font-size="15" font-weight="700" fill="#1A1A2E">🔑 IDVenta</text>
+    <text x="40" y="152" font-size="15" fill="#1A1A2E">Fecha</text>
+    <text x="40" y="186" font-size="15" fill="#1A1A2E">IDCliente</text>
+    <text x="40" y="220" font-size="15" fill="#1A1A2E">FormaPago</text>
+
+    <!-- DetalleVenta -->
+    <rect x="440" y="40" width="320" height="300" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="3"/>
+    <path d="M440 54a14 14 0 0 1 14-14h292a14 14 0 0 1 14 14v30H440z" fill="#1D4ED8"/>
+    <text x="600" y="78" text-anchor="middle" font-size="17" font-weight="800" fill="#FFFFFF">DetalleVenta</text>
+    <text x="600" y="102" text-anchor="middle" font-size="12" fill="#BFDBFE">tabla intermedia</text>
+    <text x="460" y="132" font-size="15" font-weight="700" fill="#1A1A2E">🔑 IDDetalle</text>
+    <text x="460" y="166" font-size="15" font-weight="700" fill="#C2410C">🔗 IDVenta</text>
+    <text x="460" y="200" font-size="15" font-weight="700" fill="#C2410C">🔗 IDLibro</text>
+    <text x="460" y="234" font-size="15" fill="#1A1A2E">Cantidad</text>
+    <text x="460" y="268" font-size="15" fill="#1A1A2E">PrecioUnitario</text>
+    <text x="600" y="304" text-anchor="middle" font-size="12" fill="#C2410C">una línea del ticket</text>
+
+    <!-- Productos -->
+    <rect x="880" y="40" width="300" height="240" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <path d="M880 54a14 14 0 0 1 14-14h272a14 14 0 0 1 14 14v30H880z" fill="#2563EB"/>
+    <text x="1030" y="78" text-anchor="middle" font-size="17" font-weight="800" fill="#FFFFFF">Productos</text>
+    <text x="900" y="118" font-size="15" font-weight="700" fill="#1A1A2E">🔑 IDLibro</text>
+    <text x="900" y="152" font-size="15" fill="#1A1A2E">Título</text>
+    <text x="900" y="186" font-size="15" fill="#1A1A2E">Precio</text>
+    <text x="900" y="220" font-size="15" fill="#1A1A2E">Stock</text>
+
+    <!-- conectores -->
+    <line x1="320" y1="140" x2="440" y2="140" stroke="#2563EB" stroke-width="3"/>
+    <text x="336" y="130" font-size="19" font-weight="800" fill="#2563EB">1</text>
+    <text x="408" y="130" font-size="19" font-weight="800" fill="#2563EB">N</text>
+    <line x1="760" y1="140" x2="880" y2="140" stroke="#2563EB" stroke-width="3"/>
+    <text x="776" y="130" font-size="19" font-weight="800" fill="#2563EB">N</text>
+    <text x="848" y="130" font-size="19" font-weight="800" fill="#2563EB">1</text>
+
+    <text x="600" y="392" text-anchor="middle" font-size="17" fill="#1A1A2E">Una venta lleva <tspan font-weight="800">muchos</tspan> libros y un libro sale en <tspan font-weight="800">muchas</tspan> ventas → hace falta una tabla en medio.</text>
+    <text x="600" y="422" text-anchor="middle" font-size="15" fill="#475569">Si el precio de un libro sube mañana, el ticket de ayer no cambia: el precio se guarda en cada línea.</text>
+  </g>
+</svg>
