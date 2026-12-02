@@ -18,6 +18,9 @@ dist-standalone/
 !README.md
 !ud07-psp-http-apis-rest-bloc-02.md
 !ud08-psp-apis-comerciales.md
+!ud09-psp-apis-fastapi-bloc-01.md
+!ud09-psp-apis-fastapi-bloc-02.md
+!ud09-psp-apis-fastapi-bloc-03.md
 
 # Presentation sources and generated exports (both versioned now)
 output/*.png
